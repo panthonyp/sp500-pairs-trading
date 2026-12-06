@@ -1,0 +1,54 @@
+# GICS names that appear in old Wikipedia snapshots but not in the current (2023) structure.
+# code = the GICS code that name had at the time (8 digits where known, else 6 or 4).
+# Only the first 4 digits are used. Typos on Wikipedia are mapped to the intended name.
+name,code
+Industrial Machinery,20106020
+Internet Software & Services,45101010
+Specialty Stores,25504040
+Paper Packaging,15103020
+Airlines,20302010
+Internet & Direct Marketing Retail,25502020
+Internet Retail,25502020
+Railroads,20304010
+Trucking,20304020
+General Merchandise Stores,25503020
+Department Stores,25503010
+Semiconductor Equipment,45301010
+Soft Drinks,30201030
+Personal Products,30302010
+Construction Machinery & Heavy Trucks,20106010
+Construction & Farm Machinery & Heavy Trucks,20106010
+Auto Parts & Equipment,25101010
+Hypermarkets & Super Centers,30101040
+REITs,6010
+MultiUtilities,55103010
+Metal & Glass Containers,15103010
+Agricultural Products,30202010
+Thrifts & Mortgage Finance,40102010
+Home Entertainment Software,45103020
+Broadcasting & Cable TV,2540
+Oil & Gas Refining & Marketing & Transportation,101020
+Integrated Telecommunications Services,50101020
+Health Care Distributors & Services,35102010
+Health Care Distribution & Services,35102010
+Networking Equipment,45201020
+Telecommunications Equipment,45201020
+Life Sciences Tools & Service,35203010
+Life Sciences Tool & Equipment,35203010
+Life Sciences Tolls & Services,35203010
+IT Consulting & Services,45102010
+Computer Storage & Peripherals,45202030
+Computer Hardware,45202030
+Technology Hardware & Equipment,4520
+"Technology, Hardware, Software and Supplies",45202030
+Data Processing & Outsourced Services,45102020
+Data Processing & Outsources Services,45102020
+Data Processing Services,45102020
+Credit Card Services,45102020
+Industrial Materials,20107010
+Environmental Services,20201050
+Diversified Commercial Services,20103010
+Lumber & Wood Production,6010
+Wood,6010
+Specialty Bust Chemicals,15101050
+Specialty Chemical,15101050

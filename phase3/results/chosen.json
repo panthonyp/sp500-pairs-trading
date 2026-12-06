@@ -1,0 +1,10 @@
+{
+  "lookback": 126,
+  "entry": 2.0,
+  "exit": 0.25,
+  "stop": null,
+  "cooldown": 5,
+  "cost_bps": 4.0,
+  "borrow_annual": 0.005,
+  "fdr_q": 0.05
+}

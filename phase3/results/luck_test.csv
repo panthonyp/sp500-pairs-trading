@@ -1,0 +1,3 @@
+search,cells,observed_best_sharpe,null_best_median,null_best_p95,share_of_null_runs_at_least_as_good
+"a. FDR q = 0.05 only, 180 cells",180,0.791,0.409,0.894,0.098
+b. everything looked at: all pairs + 6 FDR levels,1260,0.791,0.809,1.567,0.516

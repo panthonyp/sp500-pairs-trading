@@ -1,0 +1,23 @@
+# Hand-checked corrections to the automatic identity map (applied last by build_universe.py).
+# One row per membership stretch, matched on ticker + start date (the stretch's first day in the index).
+# yahoo_symbol: the Yahoo symbol that holds this company's history; NONE = Yahoo has no usable series.
+# asset_id: leave blank to keep the automatic one.
+ticker,start,yahoo_symbol,asset_id,note
+WYND,2006-08-01,TNL,,"Wyndham Worldwide (WYN) -> Wyndham Destinations (WYND, 2018) -> Travel + Leisure (TNL, 2021); same company, CIK 1361658"
+CHK,2006-03-03,NONE,CHK_OLD,"Old Chesapeake Energy shares were cancelled in its 2021 bankruptcy; Yahoo's EXE series starts with the new shares (Feb 2021), so the 2016-2018 index stretch is a separate asset with no Yahoo data"
+FOXA,2004-12-20,NONE,,"21st Century Fox Class A (acquired by Disney 2019-03-20); Yahoo's FOXA is the new Fox Corp from 2019-03-12"
+FOX,2015-09-21,NONE,,"21st Century Fox Class B; Yahoo's FOX is the new Fox Corp"
+LB,1996-01-02,BBWI,,"L Brands renamed Bath & Body Works (BBWI) after spinning off Victoria's Secret, 2021-08-03"
+CTL,1999-03-25,LUMN,,"CenturyLink renamed Lumen Technologies (LUMN), 2020-09-18"
+NOV,2005-03-14,NOV,,"National Oilwell Varco renamed NOV Inc., same ticker"
+OI,2009-01-02,OI,,"Owens-Illinois renamed O-I Glass, same ticker"
+CBS,1996-01-02,NONE,,"Paramount family (CBS -> VIAC -> PARA -> PSKY): Yahoo's PARA is now Parabolic Technologies, and PSKY only has data from 2026-07-29"
+VIAC,2019-12-05,NONE,,"see CBS row"
+PARA,2022-02-17,NONE,,"see CBS row"
+GPS,1996-01-02,GAP,,"Gap Inc. moved its ticker from GPS to GAP (2024); Yahoo's GAP has the full history"
+FBHS,2016-06-24,FBIN,,"Fortune Brands Home & Security renamed Fortune Brands Innovations (FBIN), Dec 2022"
+HFC,2018-06-18,DINO,,"HollyFrontier became HF Sinclair (DINO) in 2022; Yahoo's DINO has HollyFrontier's history"
+MYL,2004-04-23,VTRS,VTRS,"Mylan combined with Pfizer's Upjohn to form Viatris (2020-11-16); Mylan holders got 1 VTRS per MYL and Yahoo's VTRS series is continuous through the deal, so it is one asset"
+KORS,2013-11-13,CPRI,CPRI,"Michael Kors renamed Capri Holdings (CPRI); the membership file lists both KORS and CPRI for 2016-2018, i.e. the same company twice, so both stretches are one asset"
+JCI,1996-01-02,NONE,,"Johnson Controls Inc. before the 2016-09-02 Tyco merger: Yahoo's JCI series is Tyco International there, so no usable prices"
+DD,1996-01-02,DD,,"E.I. du Pont: Yahoo's DD series runs continuously through the 2017-08-31 DowDuPont merger (merger-day volume spike, no price break), so its pre-merger part is E.I. du Pont's returns in DowDuPont-share terms"

@@ -1,0 +1,74 @@
+pairs per window: all 161.2, FDR 3.6 (windows with no FDR pair: 8)
+
+all pairs: Sharpe over 180 cells: median -0.202, quartiles -0.288 / -0.127, best 0.047, share > 0 3%, share > 0.3 0%
+                 sharpe  sharpe_2017_2021  sharpe_2022_2026
+lookback_months                                            
+6                -0.111            -0.149            -0.020
+9                -0.172            -0.215            -0.115
+12               -0.230            -0.330            -0.122
+15               -0.267            -0.391            -0.124
+18               -0.254            -0.418            -0.132
+
+FDR pairs: Sharpe over 180 cells: median 0.340, quartiles -0.027 / 0.461, best 0.791, share > 0 73%, share > 0.3 58%
+                 sharpe  sharpe_2017_2021  sharpe_2022_2026
+lookback_months                                            
+6                 0.468            -0.132             0.906
+9                 0.391            -0.198             0.824
+12                0.416            -0.228             0.806
+15               -0.066            -0.648             0.578
+18               -0.196            -0.798             0.335
+
+chosen: {
+ "rules": "L126/e2.0/x0.25/snone",
+ "lookback_days": 126,
+ "lookback_months": 6,
+ "entry": 2.0,
+ "exit": 0.25,
+ "stop": "none",
+ "fdr_q": 0.05,
+ "cooldown": 5,
+ "cost_bps_per_side": 4.0,
+ "borrow_annual": 0.005,
+ "ann_return_pct": 3.783,
+ "ann_vol_pct": 4.842,
+ "sharpe": 0.791,
+ "max_drawdown_pct": -11.626,
+ "total_return_pct": 39.556,
+ "trades": 166,
+ "hit_rate_pct": 66.867,
+ "avg_days": 25.566,
+ "avg_trade_pnl_bps": 33.304,
+ "sharpe_2017_2021": -0.079,
+ "sharpe_2022_2026": 1.38,
+ "neighbourhood_cells": 72,
+ "neighbourhood_median_sharpe": 0.462,
+ "neighbourhood_min_sharpe": 0.166,
+ "same_rules_all_pairs_sharpe": -0.123,
+ "avg_pairs_per_period": 3.6,
+ "periods_without_pairs": 8,
+ "luck_p_180_cells": 0.098,
+ "luck_p_all_cells_looked_at": 0.516
+}
+                                           search  cells  observed_best_sharpe  null_best_median  null_best_p95  share_of_null_runs_at_least_as_good
+                  a. FDR q = 0.05 only, 180 cells    180                 0.791             0.409          0.894                                0.098
+b. everything looked at: all pairs + 6 FDR levels   1260                 0.791             0.809          1.567                                0.516
+                     fdr_q  pairs_per_period  periods_without_pairs  ann_return_pct  ann_vol_pct  sharpe  trades  sharpe_2017_2021  sharpe_2022_2026
+                      0.01               1.1                     17           0.775        5.373   0.170      53            -0.876             1.518
+                     0.025               2.3                     10           2.479        6.061   0.434     112            -0.670             1.341
+                      0.05               3.6                      8           3.783        4.842   0.791     166            -0.079             1.380
+                       0.1               7.4                      4           1.249        5.416   0.256     336            -0.370             0.584
+                       0.2              15.2                      2           0.408        4.412   0.114     678            -0.516             0.531
+                       0.3              25.6                      2           0.654        3.499   0.204    1104            -0.231             0.470
+no FDR (all Phase 1 pairs)             161.2                      0          -0.286        2.146  -0.123    6623            -0.173            -0.071
+      return_pct  sharpe  max_dd_pct  all_pairs_return_pct  all_pairs_sharpe  all_pairs_max_dd_pct
+Date                                                                                              
+2017       -2.58   -1.96       -3.12                 -1.43             -2.88                 -1.58
+2018       10.61    2.15       -1.18                  0.69              0.58                 -0.75
+2019       -7.91   -2.21       -9.38                 -1.86             -1.41                 -3.14
+2020        2.38    0.81       -3.11                  1.37              0.36                 -3.49
+2021       -3.17   -0.86       -5.37                 -0.54             -0.38                 -1.89
+2022        7.00    2.19       -1.32                  2.58              1.31                 -1.02
+2023        2.68    0.52       -3.90                  0.52              0.33                 -1.48
+2024       10.16    1.60       -3.27                  0.04              0.03                 -1.64
+2025       10.91    2.09       -2.51                 -2.07             -0.81                 -3.19
+2026        5.69    1.12       -4.47                 -1.77             -1.22                 -2.64

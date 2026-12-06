@@ -1,0 +1,13 @@
+pair HSIC/A  p=0.00001  alpha=2.008  beta=0.564
+vectorized, continuous 2017-08 onward: {'ann_return_pct': np.float64(1.31), 'ann_vol_pct': np.float64(13.405), 'sharpe': np.float64(0.164), 'max_drawdown_pct': np.float64(-35.096), 'total_return_pct': np.float64(12.396)}
+engine (buy-and-hold legs, forced exits): {'ann_return_pct': np.float64(-2.488), 'ann_vol_pct': np.float64(5.769), 'sharpe': np.float64(-0.408), 'max_drawdown_pct': np.float64(-23.239), 'total_return_pct': np.float64(-20.24), 'trades': 5, 'hit_rate_pct': np.float64(40.0), 'avg_days': np.float64(60.6), 'avg_trade_pnl_bps': np.float64(-422.334)}
+ open_date close_date         side  entry_z  leg1_open  leg1_close  leg2_open  leg2_close  by_hand_pnl_pct  engine_pnl_pct  match reason
+2017-08-03 2018-01-09  long spread    -3.06    70.2667     57.6078    56.2948     67.2116         -18.5510        -18.5510   True signal
+2018-02-14 2018-04-05  long spread    -2.11    53.6706     53.1922    65.2731     61.6457           1.3945          1.3945   True signal
+2018-04-25 2018-08-31 short spread     2.03    58.4235     60.9255    61.7583     63.5445          -1.7359         -1.7359   True signal
+                                                           test  mean_daily_bps  t_stat
+  random walks, rolling Z (shift 1), trade next close: our rule          -0.099  -0.827
+random walks, Z from the whole sample's mean/std: lookahead bug           2.137  26.826
+                                                         test  mean_daily_bps  sharpe  trades  hit_rate_pct
+200 truly mean-reverting pairs (half-life ~4 days), cost 0 bp           4.076   31.55    1662          96.7
+200 truly mean-reverting pairs (half-life ~4 days), cost 4 bp           3.854   29.78    1662          96.3

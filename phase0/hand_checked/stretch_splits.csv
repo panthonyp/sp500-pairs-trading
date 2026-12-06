@@ -1,0 +1,8 @@
+# Membership stretches where the membership file keeps one ticker continuous although the
+# ticker passed to a DIFFERENT company that day. build_universe.py cuts the stretch at
+# split_date so each piece gets its own company (CIK) and Yahoo symbol.
+ticker,split_date,note
+IR,2020-03-03,"Ingersoll-Rand plc became Trane Technologies (TT); Gardner Denver took the IR ticker as Ingersoll Rand Inc."
+FOXA,2019-03-19,"21st Century Fox (sold to Disney) -> new Fox Corporation began regular-way trading under FOXA"
+FOX,2019-03-19,"21st Century Fox Class B -> new Fox Corporation Class B"
+JCI,2016-09-02,"Johnson Controls Inc. merged into Tyco International plc (renamed Johnson Controls International plc); Yahoo's JCI history before the merger is Tyco's (0.955 share consolidation booked as a split on 2016-09-06)"

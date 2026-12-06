@@ -1,0 +1,2 @@
+comparison,sharpe_difference,bootstrap_5th_pct,bootstrap_95th_pct,share_of_resamples_at_or_below_0,luck_best_of_methods_median,luck_best_of_methods_beats_our_best_pct
+M7 minus M0,0.116,-0.073,0.343,0.161,0.328,5.9

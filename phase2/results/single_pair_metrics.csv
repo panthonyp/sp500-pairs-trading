@@ -1,0 +1,3 @@
+version,ann_return_pct,ann_vol_pct,sharpe,max_drawdown_pct,total_return_pct,trades,hit_rate_pct,avg_days,avg_trade_pnl_bps
+vectorized (constant weights),1.31,13.405,0.164,-35.096,12.396,,,,
+engine (buy-and-hold),-2.488,5.769,-0.408,-23.239,-20.24,5.0,40.0,60.6,-422.334

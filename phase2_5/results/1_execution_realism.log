@@ -1,0 +1,8 @@
+                                     ann_return_pct  ann_vol_pct  sharpe  max_drawdown_pct  total_return_pct  trades  hit_rate_pct  avg_days  avg_trade_pnl_bps  pairs_per_period  cost_paid_pct  borrow_paid_pct
+version                                                                                                                                                                                                          
+A  Phase 2 basic                             -0.065        2.181  -0.019            -7.516            -0.584    8100        59.691    24.636             -4.689             161.2           2.03             0.00
+B  + 8 bp round trip + 0.5% borrow           -0.435        2.182  -0.189            -7.920            -3.837    8100        59.000    24.636            -11.292             161.2           4.07             1.29
+C  + half-life 2-45 days                     -0.435        2.182  -0.189            -7.920            -3.837    8100        59.000    24.636            -11.292             161.2           4.07             1.29
+D  + exit band 0.5 + 5-day cooldown          -0.287        1.988  -0.135            -7.398            -2.545    8546        60.274    19.353             -7.530             161.2           4.28             1.07
+ selected_pairs  kept_2_to_45  removed_under_2  removed_over_45  median_half_life
+           5802          5802                0                0               6.8

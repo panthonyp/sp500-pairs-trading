@@ -1,0 +1,38 @@
+window,pair,reason,closed_on,event_on,closed_the_day_before,pnl_pct,pairs
+3,DOV/CAT,spinoff,2018-05-08,2018-05-09,True,1.51,all Phase 1 pairs
+3,DXC/AKAM,spinoff,2018-05-31,2018-06-01,True,-5.85,all Phase 1 pairs
+3,GPN/DXC,spinoff,2018-05-31,2018-06-01,True,-0.09,all Phase 1 pairs
+5,PCG/PNW,left the index,2019-01-17,2019-01-18,True,-29.41,all Phase 1 pairs
+10,HON/TT,spinoff,2020-02-28,2020-03-02,True,-1.51,all Phase 1 pairs
+10,RTX/ETN,spinoff,2020-04-02,2020-04-03,True,-11.24,all Phase 1 pairs
+10,ITW/RTX,spinoff,2020-04-02,2020-04-03,True,-12.57,all Phase 1 pairs
+13,AIV/FRT,spinoff,2020-12-14,2020-12-15,True,-0.27,all Phase 1 pairs
+13,AIV/REG,spinoff,2020-12-14,2020-12-15,True,0.47,all Phase 1 pairs
+15,HFC/EOG,left the index,2021-06-03,2021-06-04,True,-1.56,all Phase 1 pairs
+15,HFC/KMI,left the index,2021-06-03,2021-06-04,True,-4.64,all Phase 1 pairs
+15,HFC/XOM,left the index,2021-06-03,2021-06-04,True,-0.99,all Phase 1 pairs
+15,CNP/DTE,spinoff,2021-06-30,2021-07-01,True,-0.86,all Phase 1 pairs
+16,UNM/L,left the index,2021-09-17,2021-09-20,True,-1.48,all Phase 1 pairs
+16,UNM/LNC,left the index,2021-09-17,2021-09-20,True,-4.14,all Phase 1 pairs
+16,UNM/MET,left the index,2021-09-17,2021-09-20,True,-5.38,all Phase 1 pairs
+16,UNM/PFG,left the index,2021-09-17,2021-09-20,True,-4.2,all Phase 1 pairs
+16,IP/AVY,spinoff,2021-09-30,2021-10-01,True,-0.4,all Phase 1 pairs
+17,IBM/DXC,spinoff,2021-11-03,2021-11-04,True,0.88,all Phase 1 pairs
+17,O/DOC,spinoff,2021-11-12,2021-11-15,True,-1.43,all Phase 1 pairs
+18,BDX/BSX,spinoff,2022-03-31,2022-04-01,True,1.0,all Phase 1 pairs
+19,UAA/NKE,left the index,2022-06-17,2022-06-21,True,-4.31,all Phase 1 pairs
+21,AOS/FBHS,spinoff,2022-12-14,2022-12-15,True,0.4,all Phase 1 pairs
+21,AME/GE,spinoff,2023-01-03,2023-01-04,True,-2.76,all Phase 1 pairs
+21,TXT/GE,spinoff,2023-01-03,2023-01-04,True,2.08,all Phase 1 pairs
+23,LH/WAT,spinoff,2023-06-30,2023-07-03,True,-3.81,all Phase 1 pairs
+26,MMM/BA,spinoff,2024-03-28,2024-04-01,True,0.66,all Phase 1 pairs
+26,XRAY/BAX,left the index,2024-04-01,2024-04-02,True,-5.85,all Phase 1 pairs
+28,J/TXT,spinoff,2024-09-27,2024-09-30,True,0.28,all Phase 1 pairs
+29,LEN/MHK,spinoff,2025-01-17,2025-01-21,True,-5.58,all Phase 1 pairs
+30,LYB/CE,left the index,2025-03-21,2025-03-24,True,6.6,all Phase 1 pairs
+32,PH/HON,spinoff,2025-10-29,2025-10-30,True,-3.75,all Phase 1 pairs
+34,ADP/PAYC,left the index,2026-03-20,2026-03-23,True,-0.62,all Phase 1 pairs
+35,CTSH/EPAM,left the index,2026-06-01,2026-06-02,True,-2.47,all Phase 1 pairs
+35,SPGI/ARES,spinoff,2026-06-30,2026-07-01,True,3.59,all Phase 1 pairs
+17,O/DOC,spinoff,2021-11-12,2021-11-15,True,-1.43,FDR pairs
+29,LEN/MHK,spinoff,2025-01-17,2025-01-21,True,-5.58,FDR pairs

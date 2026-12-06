@@ -1,0 +1,3 @@
+test,mean_daily_bps,sharpe,trades,hit_rate_pct
+"200 truly mean-reverting pairs (half-life ~4 days), cost 0 bp",4.076,31.55,1662,96.7
+"200 truly mean-reverting pairs (half-life ~4 days), cost 4 bp",3.854,29.78,1662,96.3

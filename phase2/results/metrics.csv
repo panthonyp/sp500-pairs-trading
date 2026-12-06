@@ -1,0 +1,2 @@
+ann_return_pct,ann_vol_pct,sharpe,max_drawdown_pct,total_return_pct,trades,hit_rate_pct,avg_days,avg_trade_pnl_bps,label,avg_pairs_per_period,rerun_identical
+-0.065,2.181,-0.019,-7.516,-0.584,8100,59.691,24.636,-4.689,Phase 2 basic,161.2,True

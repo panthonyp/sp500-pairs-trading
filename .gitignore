@@ -1,0 +1,13 @@
+# Python environment and caches
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Data: about 180 MB of downloaded and processed prices (re-create with the Phase 0 scripts)
+phase0/data/
+
+# Per-stock verification charts and download cache (re-create with phase0/verification/code/)
+phase0/verification/results/stocks/
+phase0/verification/results/cache/

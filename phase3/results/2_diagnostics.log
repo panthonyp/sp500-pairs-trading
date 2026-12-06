@@ -1,0 +1,48 @@
+            pairs  selected_per_period  pct_of_selected_that_traded  avg_open_per_day  avg_gross_exposure  periods_without_any_trade
+all Phase 1 pairs                161.2                         91.1              82.3               0.513                          0
+        FDR pairs                  3.6                         93.8               1.9               0.391                          9
+                                                      0          1
+pairs                                 all Phase 1 pairs  FDR pairs
+trades_checked                                     6623        166
+max_abs_pnl_error                                   0.0        0.0
+trades_with_missing_price_while_open                  0          0
+leg_days_held                                    372562       8488
+unchanged_price_days_pct                          0.423      0.683
+runs_of_3_unchanged_days                              0          0
+forced_event_exits                                   35          2
+all_closed_the_day_before_the_event                True       True
+all_period_end_exits_on_last_day                   True       True
+single-day leg moves > 20% while a position was open: 106 (4 in the FDR strategy)
+ window      pair  leg       date  move_pct  trade_pnl_pct                   phase0_check     pairs
+     13   AXP/RJF  AXP 2020-11-09      21.4           7.02 below Phase 0's 40% flag level FDR pairs
+     13  TJX/EXPE EXPE 2020-11-09      24.6           3.06 below Phase 0's 40% flag level FDR pairs
+     16 ENPH/IPGP ENPH 2021-10-27      24.7         -13.96 below Phase 0's 40% flag level FDR pairs
+     25 META/TTWO META 2024-02-02      20.3           8.44 below Phase 0's 40% flag level FDR pairs
+                                          all      fdr
+gross_pnl_before_costs_pct_per_year     0.244    4.286
+trading_costs_pct_per_year              0.372    0.352
+borrow_fees_pct_per_year                0.135    0.103
+net_pnl_pct_per_year                   -0.263    3.830
+costs_as_pct_of_gross_pnl             207.800   10.600
+turnover_x_capital_per_year             9.300    8.810
+round_trips                          6623.000  166.000
+avg_gross_exposure                      0.513    0.391
+                trades  share_pct  avg_pnl_pct  win_rate_pct  avg_days_held  contribution_to_portfolio_pct
+reason                                                                                                    
+end of period     3525       53.2        -2.86          26.1           33.7                         -63.06
+signal            3063       46.2         3.12          95.9           21.8                          61.44
+spinoff             22        0.3        -1.78          40.9           19.0                          -0.36
+left the index      13        0.2        -4.50           7.7           25.5                          -0.38
+               trades  share_pct avg_pnl_pct  win_rate_pct  avg_days_held  contribution_to_portfolio_pct
+reason                                                                                                  
+signal             89       53.6        2.86          98.9           18.6                          62.17
+end of period      75       45.2       -2.56          30.7           34.2                         -26.72
+spinoff             2        1.2       -3.51           0.0           13.0                          -1.07
+ lookback_months  lookback_days  share_of_pair_days_with_abs_z_at_least_2_pct
+               6            126                                          24.2
+               9            189                                          28.7
+              12            252                                          31.1
+              15            315                                          23.9
+              18            378                                          17.0
+{'pre_formation_spread_std_vs_formation_median': 1.62, 'pre_formation_spread_mean_offset_in_formation_sds_median': 2.47}
+example pair-periods: [(np.int64(7), np.int64(0)), (np.int64(29), np.int64(5)), (np.int64(17), np.int64(8))]

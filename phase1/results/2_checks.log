@@ -1,0 +1,97 @@
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+phase1/code/2_checks.py:70: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  used = adfuller(y - a - b * x, autolag=lag.upper(), regression="n")[2]
+A. pass rates (%)
+                                      pass_pct_one_direction  pass_pct_both_directions
+kind                                                                                 
+independent random walks                               11.1                       1.5
+truly cointegrated (half-life 6.6d)                    87.0                      80.0
+
+B. full coint() output for 5 pairs
+  k leg1 leg2 autolag  t_stat  p_value  crit_1pct  crit_5pct  crit_10pct  lags_used  nobs
+29   IT  IBM     aic  -8.691      0.0     -3.941     -3.361      -3.061          0   252
+29   IT  IBM     bic  -8.691      0.0     -3.941     -3.361      -3.061          0   252
+ 1  PNW  SRE     aic  -6.724      0.0     -3.941     -3.361      -3.061          1   252
+ 1  PNW  SRE     bic  -5.958      0.0     -3.941     -3.361      -3.061          0   252
+13  AXP  RJF     aic  -6.506      0.0     -3.941     -3.361      -3.061          3   252
+13  AXP  RJF     bic  -5.979      0.0     -3.941     -3.361      -3.061          1   252
+ 9  WTW  ALL     aic  -6.829      0.0     -3.941     -3.361      -3.061          1   252
+ 9  WTW  ALL     bic  -6.644      0.0     -3.941     -3.361      -3.061          0   252
+ 9 VRSN ADBE     aic  -6.169      0.0     -3.941     -3.361      -3.061          0   252
+ 9 VRSN ADBE     bic  -6.169      0.0     -3.941     -3.361      -3.061          0   252
+
+B. AIC vs BIC lag selection
+  k  candidates  pass_aic  pass_bic  pass_both  jaccard_pct
+ 0        4473       189       235        168         65.6
+20        5524       141       171        119         61.7
+
+C. hedge ratio over the whole sample
+ leg1     leg2  beta_formation  beta_min  beta_max  beta_std
+ AIZ        L           0.553    -0.597     1.840     0.536
+ RJF    BRK.B           1.449    -1.339     1.999     0.730
+ VFC      UAA           0.548    -0.716     1.252     0.423
+ UNM      HIG           1.285    -1.278     3.407     0.809
+ AIZ       GL           0.743    -1.448     2.293     0.710
+ LLY     VRTX           0.821    -1.772     2.450     0.837
+ BLK     NDAQ           1.119    -0.271     1.916     0.394
+ VFC       UA           0.543    -0.695     1.332     0.431
+ AAL      UAL           0.803    -0.950     1.364     0.530
+ MGM      MAR           1.489    -0.478     1.753     0.574
+ HAL      BKR           1.555    -0.751     1.805     0.578
+ PKG DOW_2019           0.401    -1.091     1.567     0.472
+ RJF      BNY           0.890    -0.159     1.937     0.436
+ MLM       CF           0.618    -0.443     1.630     0.449
+ HLT     WYNN           0.637    -0.683     0.861     0.337
+   J      HON           0.636    -0.595     1.864     0.596
+ISRG     RVTY           0.771    -0.796     1.905     0.607
+  GD      TXT           0.546    -0.362     1.202     0.351
+MDLZ      PEP           0.913    -0.681     1.797     0.502
+  IR       PH           0.810    -0.015     1.717     0.374
+
+D. lookahead: Z before day 200 unchanged after editing the future: True; today's value inside today's mean without shift(1) changes Z on day 200 by 0.027 (that is why we shift)
+
+F. pass rate by industry group (all windows)
+        candidates  passed  pass_rate_pct
+gics4                                   
+5510        14321     747           5.22
+4010         3159     160           5.06
+5010          144       7           4.86
+2520         3755     163           4.34
+4510        15376     630           4.10
+5020         3012      90           2.99
+6010        12390     365           2.95
+3510        23100     669           2.90
+4030         8308     238           2.86
+4530         4475     128           2.86
+4020        15077     427           2.83
+2010        35602     982           2.76
+2020         1496      41           2.74
+2530         4081     107           2.62
+1510        10508     263           2.50
+4520         5848     141           2.41
+1010         6737     161           2.39
+2550         7808     179           2.29
+2030         3055      59           1.93
+3520         7033     133           1.89
+2510          332       5           1.51
+3030          618       8           1.29
+3020         7336      94           1.28
+3010          438       5           1.14
+6020           11       0           0.00

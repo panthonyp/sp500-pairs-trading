@@ -1,0 +1,32 @@
+sym,yahoo_date,yahoo_ratio,source_ratio,source_ex_date,ratio_match,date_match,source_url,evidence,notes
+BF-B,2016-08-19,2.0,2,2016-08-19,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/BFB_Split_39453.pdf,"OCC memo 39453: 2-for-1, record 8/8, payable 8/18, ex 8/19/16",Class B
+CHD,2016-09-02,2.0,2,2016-09-02,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/CHD_Split_39509.pdf,"OCC memo 39509: 2-for-1, payable 9/1, ex-distribution 9/2/16",
+ICE,2016-11-04,5.0,5,2016-11-04,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ICE_Split_39933.pdf,"OCC memo 39933: 5-for-1, payable 11/3, ex-distribution 11/4/16",
+MNST,2016-11-10,3.0,3,2016-11-10,Y,Y,https://www.sec.gov/Archives/edgar/data/0000865752/000110465916150144/a16-19907_1ex99d1.htm,"Company release: 3-for-1 stock dividend, distributed 11/9, split-adjusted trading expected 11/10",Source says 'anticipated'; no OCC memo opened
+CMCSA,2017-02-21,2.0,2,2017-02-21,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/CMCSA_Split_40669.pdf,"OCC memo 40669: 2-for-1, payable 2/17, ex-distribution 2/21/17",
+BALL,2017-05-17,2.0,2,2017-05-17,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/BLL_Split_41142.pdf,"OCC memo 41142: 2-for-1, payable 5/16, ex-distribution 5/17/17",Company 8-K gives only distribution date 5/16
+XRX,2017-06-15,0.25,0.25,2017-06-15,Y,Y,https://www.sec.gov/Archives/edgar/data/0000108772/000119312517203567/d409562dex991.htm,Xerox release: one-for-four reverse split filed 6/14; split-adjusted trading at open 6/15/17,Company 8-K; reverse split
+HSIC,2017-09-15,2.0,2,2017-09-15,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/HSIC_Split_41708.pdf,"OCC memo 41708: 2-for-1, payable 9/14, ex-distribution 9/15/17",
+ISRG,2017-10-06,3.0,3,2017-10-06,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ISRG_Split_41918.pdf,"OCC memo 41918: 3-for-1, payable 10/5, ex-distribution 10/6/17",
+BF-B,2018-03-01,1.25,1.25,2018-03-01,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/BFB_Split_42629.pdf,"OCC memo 42629: 5-for-4, payable 2/28, ex-distribution 3/1/18",Class B
+AFL,2018-03-19,2.0,2,2018-03-19,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/AFL_split_42781.pdf,"OCC memo 42781: 2-for-1, payable 3/16, ex-distribution 3/19/18",
+FISV,2018-03-20,2.0,2,2018-03-20,Y,Y,https://miaxglobal.com/sites/default/files/alert-files/FISV_split_42703.pdf,"OCC memo 42703: 2-for-1, payable 3/19, ex-distribution 3/20/18",
+TJX,2018-11-07,2.0,2,2018-11-07,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/TJX_Split_43910.pdf,"OCC memo 43910: 2-for-1, payable 11/6, ex-distribution 11/7/18",
+ROL,2018-12-11,1.5,1.5,2018-12-11,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ROL_Split_44102.pdf,"OCC memo 44102: 3-for-2, payable 12/10, ex-distribution 12/11/18",
+CNC,2019-02-07,2.0,2,2019-02-07,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/CNC_Split_44493.pdf,"OCC memo 44493: 2-for-1, payable 2/6, ex-distribution 2/7/19",
+FAST,2019-05-23,2.0,2,2019-05-23,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/FAST_Distribution_45072.pdf,"OCC memo 45072: 2-for-1, payable 5/22, ex-distribution 5/23/19",
+ODFL,2020-03-25,1.5,1.5,2020-03-25,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ODFL_Split_46589.pdf,"OCC memo 46589: 3-for-2, payable 3/24, ex-distribution 3/25/20",
+EW,2020-06-01,3.0,3,2020-06-01,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/EW_Split_47002.pdf,"OCC memo 47002: 3-for-1, payable 5/29, ex-distribution 6/1/20",
+AAPL,2020-08-31,4.0,4,2020-08-31,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/AAPL_Split_47369.pdf,"OCC memo 47369: 4-for-1, payable 8/28, ex-distribution 8/31/20",
+NEE,2020-10-27,4.0,4,2020-10-27,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/NEE_Split_47632.pdf,"OCC memo 47632: 4-for-1, payable 10/26, ex-distribution 10/27/20",
+MKC,2020-12-01,2.0,2,2020-12-01,Y,Y,https://boxoptions.com/assets/BOXOnnMemo204825.pdf,"OCC memo 47778 via BOX: 2-for-1, payable 11/30, ex-distribution 12/1/20",
+ROL,2020-12-11,1.5,1.5,2020-12-11,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ROL_Split_47856.pdf,"OCC memo 47856: 3-for-2, payable 12/10, ex-distribution 12/11/20",
+APH,2021-03-05,2.0,2,2021-03-05,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/APH_Split_48325.pdf,"OCC memo 48325: 2-for-1, payable 3/4, ex-distribution 3/5/21",
+SHW,2021-04-01,3.0,3,2021-04-01,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/SHW_Split_48368.pdf,"OCC memo 48368: 3-for-1, payable 3/31, ex-distribution 4/1/21",
+CSX,2021-06-29,3.0,3,2021-06-29,Y,Y,https://boxoptions.com/assets/BOXOnnMemo205112.pdf,"OCC memo 48809 via BOX: 3-for-1, payable 6/28, ex-distribution 6/29/21",
+NVDA,2021-07-20,4.0,4,2021-07-20,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/NVDA_Split_48828.pdf,"OCC memo 48828: 4-for-1, payable 7/19, ex-distribution 7/20/21",
+GE,2021-08-02,0.125,0.125,2021-08-02,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/GE_revsplit_48921.pdf,"OCC memo 48921: 1-for-8 reverse split, each share becomes 0.125, effective 8/2/21",Reverse split; OCC lists date 8/2/21
+RJF,2021-09-22,1.5,1.5,2021-09-22,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/RJF_Split_49242.pdf,"OCC memo 49242: 3-for-2, payable 9/21, ex-distribution 9/22/21",
+ISRG,2021-10-05,3.0,3,2021-10-05,Y,Y,https://boxoptions.com/assets/BOXOnnMemo205222.pdf,"OCC memo 49297 via BOX: 3-for-1, payable 10/4, ex-distribution 10/5/21",
+MCHP,2021-10-13,2.0,2,2021-10-13,Y,Y,https://boxoptions.com/assets/BOXOnnMemo205234.pdf,"OCC memo 49303 via BOX: 2-for-1, payable 10/12, ex-distribution 10/13/21",
+ANET,2021-11-18,4.0,4,2021-11-18,Y,Y,https://www.miaxglobal.com/sites/default/files/alert-files/ANET_Split_49520.pdf,"OCC memo 49520: 4-for-1, payable 11/17, ex-distribution 11/18/21",

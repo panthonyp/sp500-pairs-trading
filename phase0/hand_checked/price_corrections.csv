@@ -1,0 +1,11 @@
+# Hand-checked fixes to Yahoo's adjustment on corporate-action days (verification 2026-11-13).
+# Applied by coverage.py when it builds phase0/data/final_panel/; the raw downloads in phase0/data/yahoo_prices/ are left as Yahoo sent them.
+# Each row: every price in `columns` BEFORE `date` is divided by `divide_history_by`.
+#   > 1 lowers the old prices (a spinoff Yahoo missed or under-adjusted); < 1 raises them (an adjustment Yahoo made twice).
+# Factors for BIIB, APTV and RTX are MarketWatch's own adjustment for the same event: the ratio Yahoo / MarketWatch Close is
+# constant (to 0.01%) before the date and 1.0000 after it (phase0/verification/results/tables/F_marketwatch_daily.csv).
+yahoo_symbol,date,columns,divide_history_by,problem,source
+BIIB,2017-02-02,Close|Adj Close,1.08565,"Bioverativ spinoff (1 BIVV per 2 BIIB) not booked by Yahoo: fake -6.2% day (MarketWatch +1.8%)",MarketWatch daily history; https://www.marketwatch.com/investing/stock/biib/download-data
+APTV,2026-04-01,Close|Adj Close,1.18052,"VGNT spinoff (1 per 3 APTV) not booked by Yahoo: fake -10.6% day (MarketWatch +5.6%)",MarketWatch daily history; https://www.marketwatch.com/investing/stock/aptv/download-data
+RTX,2020-04-03,Close|Adj Close,1.06699,"Carrier + Otis spinoff: Yahoo's factor 1.589 too small (market-implied 1.89); Yahoo -7.8% vs MarketWatch -1.6% that day",MarketWatch daily history; https://www.marketwatch.com/investing/stock/rtx/download-data
+XRX,2017-01-03,Adj Close,0.870457,"Conduent spinoff booked twice: as a 1.518 split and again as a $2.98 dividend (factor 1 - 2.98/23.004); Adj Close jumped +37.6% while Close (+19.8%) matches MarketWatch",Yahoo's own Dividends and Stock Splits columns in phase0/data/yahoo_prices/XRX.parquet; MarketWatch daily history

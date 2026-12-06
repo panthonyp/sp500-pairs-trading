@@ -1,0 +1,11 @@
+method,sharpe,sharpe_2017_2021,sharpe_2022_2026,ann_return_pct,ann_vol_pct,max_drawdown_pct,calmar,avg_gross_leverage,max_gross_leverage,max_gross_at_market_value,pos_years_2018_2025,trades,avg_open_pairs,rejected_by_correlation,rejected_by_gross_limit
+M0  equal share of committed capital (= Phase 3),0.791,-0.079,1.38,3.783,4.842,-11.626,0.33,0.391,1.0,1.14,6,166.0,1.88,0.0,0.0
+M1  fixed 25% per trade,0.301,-0.351,1.218,1.381,4.957,-19.51,0.07,0.468,2.0,2.102,6,165.0,1.87,0.0,1.0
+M2  inverse volatility (10-50% per trade),0.147,-0.687,1.365,0.583,4.733,-23.15,0.03,0.537,2.0,2.097,6,165.0,1.87,0.0,6.0
+M3  conviction: 25% x |z| / 2,0.123,-0.463,0.991,0.608,6.746,-29.156,0.02,0.589,2.0,2.235,6,163.0,1.85,0.0,29.0
+"M4  evidence tiers: q<=0.05 at 25%, 0.05<q<=0.20 at 8%",0.142,-0.703,1.307,0.688,6.199,-23.412,0.03,0.861,2.0,2.193,6,600.0,7.41,0.0,713.0
+M5  adaptive half-Kelly from past trades only,0.176,-0.41,0.789,0.754,4.965,-18.051,0.04,0.29,2.0,2.232,3,75.0,0.81,0.0,14.0
+M6  M0 + portfolio volatility target 8%/yr,0.813,-0.006,1.598,7.19,9.033,-24.863,0.29,0.73,2.0,2.242,6,,,,
+M7  M0 + reject if correlation > 0.7 (PDF),0.907,0.08,1.432,3.707,4.107,-7.532,0.49,0.345,1.0,1.098,6,147.0,1.66,262.0,0.0
+M8  M1 + reject if correlation > 0.7 (PDF),0.373,-0.196,1.231,1.45,4.077,-12.579,0.12,0.413,2.0,2.063,6,146.0,1.65,262.0,1.0
+FINAL  M7 x 1.8 (market-value gross stays under 200%),0.907,0.08,1.432,6.642,7.393,-13.184,0.5,0.622,1.8,1.977,6,147.0,1.66,,

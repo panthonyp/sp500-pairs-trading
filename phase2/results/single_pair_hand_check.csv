@@ -1,0 +1,4 @@
+open_date,close_date,side,entry_z,leg1_open,leg1_close,leg2_open,leg2_close,by_hand_pnl_pct,engine_pnl_pct,match,reason
+2017-08-03,2018-01-09,long spread,-3.06,70.2667,57.6078,56.2948,67.2116,-18.551,-18.551,True,signal
+2018-02-14,2018-04-05,long spread,-2.11,53.6706,53.1922,65.2731,61.6457,1.3945,1.3945,True,signal
+2018-04-25,2018-08-31,short spread,2.03,58.4235,60.9255,61.7583,63.5445,-1.7359,-1.7359,True,signal
